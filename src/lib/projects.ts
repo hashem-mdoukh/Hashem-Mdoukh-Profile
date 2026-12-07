@@ -17,7 +17,7 @@ export const projects: ProjectMeta[] = [
     key: "resumax",
     stack: ["Next.js 16", "Express 5", "Prisma", "PostgreSQL", "Gemini API", "Puppeteer", "Turborepo"],
     repo: "https://github.com/FALO-Enterprise/SAAS-Resume-Builder",
-    live: "https://resumax-frontend.fly.dev/en",
+    live: "https://resumaxai.com/",
   },
   {
     key: "imagine",
